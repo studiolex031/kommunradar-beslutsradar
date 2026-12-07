@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Kommunen hittades inte – Beslutsradar{% endblock %}
+{% block main %}
+<div class="wrap">
+  <div class="hero">
+    <h1 style="font-size: 30px;">Vi bevakar inte ”{{ slug }}” ännu</h1>
+    <p>Kontrollera stavningen eller sök bland alla 290 kommuner.</p>
+    <div class="btns" style="justify-content: center;">
+      <a class="cta" href="/kommun">Alla kommuner</a>
+      <a class="cta ghost" href="/">Till startsidan</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

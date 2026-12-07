@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% block title %}Kommunbevakning i {{ kommun.short }} – protokoll, upphandlingar & bygg | Beslutsradar{% endblock %}
+{% block description %}Bevaka {{ kommun.name }} gratis: var kommunen publicerar protokoll, upphandlingar, detaljplaner och markärenden – och hur du får besluten lästa åt dig varje morgon.{% endblock %}
+{% block head %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Var publicerar {{ kommun.name }} sina protokoll och upphandlingar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "På kommunens egen webbplats, {{ kommun.website }}. Beslutsradar länkar direkt till rätt sökningar för upphandlingar, protokoll, detaljplaner och markärenden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hur får jag besluten bevakade automatiskt i {{ kommun.short }}?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kommunradar läser kommunens protokoll, upphandlingar och bygg-/markärenden varje dag och skickar en daglig signal i inkorgen. Första 7 dagarna är gratis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vad kostar bevakning av {{ kommun.short }}?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nivån Lokal bevakar en kommun och kostar 290 kr per månad efter 7 dagars gratisprov. Ingen bindningstid."
+      }
+    }
+  ]
+}
+</script>
+{% endblock %}
+{% block main %}
+<div class="wrap">
+  <div class="hero" style="text-align: left; padding-bottom: 8px;">
+    <span class="pill">{{ kommun.name }} · {{ kommun.county }}</span>
+    <h1 style="font-size: 32px;">Kommunbevakning i {{ kommun.short }}</h1>
+    <p>Beslut om bygg, mark och teknik fattas i {{ kommun.short }} långt innan något ligger ute i en upphandling.
+       Här är källorna – gratis. Vill du ha dem lästa åt dig varje morgon, är det Kommunradars jobb.</p>
+    <div class="btns">
+      <a class="cta" href="{{ kommunradar_url }}{{ utm }}">Bevaka {{ kommun.short }} – 7 dagar gratis</a>
+      <a class="cta ghost" href="{{ kommunradar_url }}{{ utm }}">Gratis veckobrev</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>Officiella källor i {{ kommun.short }}</h2>
+    <p class="lead">Sökningar begränsade till kommunens egen webbplats, så du landar direkt bland deras egna handlingar.</p>
+    <table class="sources">
+      <tr>
+        <td>Kommunens webbplats</td>
+        <td><a href="{{ kommun.website }}" rel="nofollow">{{ kommun.website }}</a></td>
+      </tr>
+      {% for source in sources %}
+      <tr>
+        <td>{{ source.label }}</td>
+        <td><a href="{{ source.url }}" rel="nofollow">{{ source.label }} på kommunens webbplats</a></td>
+      </tr>
+      {% endfor %}
+    </table>
+  </section>
+
+  <section>
+    <h2>Det Kommunradar bevakar åt dig i {{ kommun.short }}</h2>
+    <div class="grid">
+      <div class="card"><h3>Protokoll & beslut</h3><p>Kommunstyrelse och nämnder: detaljplaner, markanvisningar, ramavtal.</p></div>
+      <div class="card"><h3>Upphandlingar</h3><p>Nya upphandlingar och tilldelningar, sorterade per kommun och ämne.</p></div>
+      <div class="card"><h3>Bygg & mark</h3><p>Planuppdrag, byggstart och solceller på kommunala tak.</p></div>
+    </div>
+    <div class="btns">
+      <a class="cta" href="{{ kommunradar_url }}{{ utm }}">Starta 7 dagar gratis – 290 kr/mån därefter</a>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Vanliga frågor om bevakning i {{ kommun.short }}</h2>
+    <dl>
+      <dt>Var publicerar {{ kommun.name }} sina protokoll?</dt>
+      <dd>På kommunens egen webbplats, <a href="{{ kommun.website }}" rel="nofollow">{{ kommun.website }}</a>. Länkarna ovan går direkt till rätt sökningar.</dd>
+      <dt>Hur ofta uppdateras bevakningen?</dt>
+      <dd>Beslutsradar visar källorna. Som prenumerant på Kommunradar får du en daglig signal i inkorgen varje vardagsmorgon.</dd>
+      <dt>Vad kostar det?</dt>
+      <dd>Lokal bevakning av {{ kommun.short }}: 7 dagar gratis, därefter 290 kr/mån. Ingen bindningstid, säg upp när du vill.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Fler kommuner i {{ kommun.county }}</h2>
+    <div class="chips">
+      {% for n in neighbours %}
+      <a href="/kommun/{{ n.slug }}">{{ n.short }}</a>
+      {% endfor %}
+    </div>
+    <p style="margin-top: 18px;"><a href="/kommun">Alla 290 kommuner →</a></p>
+  </section>
+</div>
+{% endblock %}

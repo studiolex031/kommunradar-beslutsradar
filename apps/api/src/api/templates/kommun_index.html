@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Alla kommuner – Beslutsradar{% endblock %}
+{% block description %}Bevakningssidor för alla Sveriges 290 kommuner: protokoll, upphandlingar och bygg-/markärenden, sorterade efter län.{% endblock %}
+{% block main %}
+<div class="wrap">
+  <div class="hero" style="padding-bottom: 10px;">
+    <h1>Alla 290 kommuner</h1>
+    <p>Välj kommun och se var besluten publiceras – och hur du får dem bevakade automatiskt.</p>
+  </div>
+  <section>
+    {% for county, kommuner in counties %}
+    <div class="county">
+      <h3>{{ county }}</h3>
+      <div class="chips">
+        {% for kommun in kommuner %}
+        <a href="/kommun/{{ kommun.slug }}">{{ kommun.short }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,2612 @@
+[
+ {
+  "code": "0114",
+  "name": "Upplands Väsby kommun",
+  "short": "Upplands Väsby",
+  "slug": "upplands-vasby",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.upplandsvasby.se"
+ },
+ {
+  "code": "0115",
+  "name": "Vallentuna kommun",
+  "short": "Vallentuna",
+  "slug": "vallentuna",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.vallentuna.se"
+ },
+ {
+  "code": "0117",
+  "name": "Österåkers kommun",
+  "short": "Österåker",
+  "slug": "osteraker",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.osteraker.se"
+ },
+ {
+  "code": "0120",
+  "name": "Värmdö kommun",
+  "short": "Värmdö",
+  "slug": "varmdo",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.varmdo.se"
+ },
+ {
+  "code": "0123",
+  "name": "Järfälla kommun",
+  "short": "Järfälla",
+  "slug": "jarfalla",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.jarfalla.se"
+ },
+ {
+  "code": "0125",
+  "name": "Ekerö kommun",
+  "short": "Ekerö",
+  "slug": "ekero",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.ekero.se"
+ },
+ {
+  "code": "0126",
+  "name": "Huddinge kommun",
+  "short": "Huddinge",
+  "slug": "huddinge",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.huddinge.se"
+ },
+ {
+  "code": "0127",
+  "name": "Botkyrka kommun",
+  "short": "Botkyrka",
+  "slug": "botkyrka",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.botkyrka.se"
+ },
+ {
+  "code": "0128",
+  "name": "Salems kommun",
+  "short": "Salem",
+  "slug": "salem",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.salem.se"
+ },
+ {
+  "code": "0136",
+  "name": "Haninge kommun",
+  "short": "Haninge",
+  "slug": "haninge",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.haninge.se"
+ },
+ {
+  "code": "0138",
+  "name": "Tyresö kommun",
+  "short": "Tyresö",
+  "slug": "tyreso",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.tyreso.se"
+ },
+ {
+  "code": "0139",
+  "name": "Upplands-Bro kommun",
+  "short": "Upplands-Bro",
+  "slug": "upplands-bro",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.upplands-bro.se"
+ },
+ {
+  "code": "0140",
+  "name": "Nykvarns kommun",
+  "short": "Nykvarn",
+  "slug": "nykvarn",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.nykvarn.se"
+ },
+ {
+  "code": "0160",
+  "name": "Täby kommun",
+  "short": "Täby",
+  "slug": "taby",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.taby.se"
+ },
+ {
+  "code": "0162",
+  "name": "Danderyds kommun",
+  "short": "Danderyd",
+  "slug": "danderyd",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.danderyd.se"
+ },
+ {
+  "code": "0163",
+  "name": "Sollentuna kommun",
+  "short": "Sollentuna",
+  "slug": "sollentuna",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.sollentuna.se"
+ },
+ {
+  "code": "0180",
+  "name": "Stockholms kommun",
+  "short": "Stockholm",
+  "slug": "stockholm",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://start.stockholm"
+ },
+ {
+  "code": "0181",
+  "name": "Södertälje kommun",
+  "short": "Södertälje",
+  "slug": "sodertalje",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.sodertalje.se"
+ },
+ {
+  "code": "0182",
+  "name": "Nacka kommun",
+  "short": "Nacka",
+  "slug": "nacka",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.nacka.se"
+ },
+ {
+  "code": "0183",
+  "name": "Sundbybergs kommun",
+  "short": "Sundbyberg",
+  "slug": "sundbyberg",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.sundbyberg.se"
+ },
+ {
+  "code": "0184",
+  "name": "Solna kommun",
+  "short": "Solna",
+  "slug": "solna",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.solna.se"
+ },
+ {
+  "code": "0186",
+  "name": "Lidingö kommun",
+  "short": "Lidingö",
+  "slug": "lidingo",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.lidingo.se"
+ },
+ {
+  "code": "0187",
+  "name": "Vaxholms kommun",
+  "short": "Vaxholm",
+  "slug": "vaxholm",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.vaxholm.se"
+ },
+ {
+  "code": "0188",
+  "name": "Norrtälje kommun",
+  "short": "Norrtälje",
+  "slug": "norrtalje",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "https://www.norrtalje.se"
+ },
+ {
+  "code": "0191",
+  "name": "Sigtuna kommun",
+  "short": "Sigtuna",
+  "slug": "sigtuna",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.sigtuna.se"
+ },
+ {
+  "code": "0192",
+  "name": "Nynäshamns kommun",
+  "short": "Nynäshamn",
+  "slug": "nynashamn",
+  "county_code": "01",
+  "county": "Stockholms län",
+  "website": "http://www.nynashamn.se"
+ },
+ {
+  "code": "0305",
+  "name": "Håbo kommun",
+  "short": "Håbo",
+  "slug": "habo-3",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "https://www.habo.se"
+ },
+ {
+  "code": "0319",
+  "name": "Älvkarleby kommun",
+  "short": "Älvkarleby",
+  "slug": "alvkarleby",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "http://www.alvkarleby.se"
+ },
+ {
+  "code": "0330",
+  "name": "Knivsta kommun",
+  "short": "Knivsta",
+  "slug": "knivsta",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "http://www.knivsta.se"
+ },
+ {
+  "code": "0331",
+  "name": "Heby kommun",
+  "short": "Heby",
+  "slug": "heby",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "https://www.heby.se"
+ },
+ {
+  "code": "0360",
+  "name": "Tierps kommun",
+  "short": "Tierp",
+  "slug": "tierp",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "https://www.tierp.se"
+ },
+ {
+  "code": "0380",
+  "name": "Uppsala kommun",
+  "short": "Uppsala",
+  "slug": "uppsala",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "https://www.uppsala.se"
+ },
+ {
+  "code": "0381",
+  "name": "Enköpings kommun",
+  "short": "Enköping",
+  "slug": "enkoping",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "https://enkoping.se"
+ },
+ {
+  "code": "0382",
+  "name": "Östhammars kommun",
+  "short": "Östhammar",
+  "slug": "osthammar",
+  "county_code": "03",
+  "county": "Uppsala län",
+  "website": "http://www.osthammar.se"
+ },
+ {
+  "code": "0428",
+  "name": "Vingåkers kommun",
+  "short": "Vingåker",
+  "slug": "vingaker",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "http://www.vingaker.se"
+ },
+ {
+  "code": "0461",
+  "name": "Gnesta kommun",
+  "short": "Gnesta",
+  "slug": "gnesta",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "http://www.gnesta.se"
+ },
+ {
+  "code": "0480",
+  "name": "Nyköpings kommun",
+  "short": "Nyköping",
+  "slug": "nykoping",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "https://nykoping.se"
+ },
+ {
+  "code": "0481",
+  "name": "Oxelösunds kommun",
+  "short": "Oxelösund",
+  "slug": "oxelosund",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "http://www.oxelosund.se"
+ },
+ {
+  "code": "0482",
+  "name": "Flens kommun",
+  "short": "Flen",
+  "slug": "flen",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "https://flen.se"
+ },
+ {
+  "code": "0483",
+  "name": "Katrineholms kommun",
+  "short": "Katrineholm",
+  "slug": "katrineholm",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "https://www.katrineholm.se"
+ },
+ {
+  "code": "0484",
+  "name": "Eskilstuna kommun",
+  "short": "Eskilstuna",
+  "slug": "eskilstuna",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "http://www.eskilstuna.se"
+ },
+ {
+  "code": "0486",
+  "name": "Strängnäs kommun",
+  "short": "Strängnäs",
+  "slug": "strangnas",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "https://www.strangnas.se"
+ },
+ {
+  "code": "0488",
+  "name": "Trosa kommun",
+  "short": "Trosa",
+  "slug": "trosa",
+  "county_code": "04",
+  "county": "Södermanlands län",
+  "website": "https://www.trosa.se"
+ },
+ {
+  "code": "0509",
+  "name": "Ödeshögs kommun",
+  "short": "Ödeshög",
+  "slug": "odeshog",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.odeshog.se"
+ },
+ {
+  "code": "0512",
+  "name": "Ydre kommun",
+  "short": "Ydre",
+  "slug": "ydre",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.ydre.se"
+ },
+ {
+  "code": "0513",
+  "name": "Kinda kommun",
+  "short": "Kinda",
+  "slug": "kinda",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.kinda.se"
+ },
+ {
+  "code": "0560",
+  "name": "Boxholms kommun",
+  "short": "Boxholm",
+  "slug": "boxholm",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.boxholm.se"
+ },
+ {
+  "code": "0561",
+  "name": "Åtvidabergs kommun",
+  "short": "Åtvidaberg",
+  "slug": "atvidaberg",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.atvidaberg.se"
+ },
+ {
+  "code": "0562",
+  "name": "Finspångs kommun",
+  "short": "Finspång",
+  "slug": "finspang",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "http://www.finspang.se"
+ },
+ {
+  "code": "0563",
+  "name": "Valdemarsviks kommun",
+  "short": "Valdemarsvik",
+  "slug": "valdemarsvik",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.valdemarsvik.se"
+ },
+ {
+  "code": "0580",
+  "name": "Linköpings kommun",
+  "short": "Linköping",
+  "slug": "linkoping",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.linkoping.se"
+ },
+ {
+  "code": "0581",
+  "name": "Norrköpings kommun",
+  "short": "Norrköping",
+  "slug": "norrkoping",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "http://www.norrkoping.se"
+ },
+ {
+  "code": "0582",
+  "name": "Söderköpings kommun",
+  "short": "Söderköping",
+  "slug": "soderkoping",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "http://www.soderkoping.se"
+ },
+ {
+  "code": "0583",
+  "name": "Motala kommun",
+  "short": "Motala",
+  "slug": "motala",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.motala.se"
+ },
+ {
+  "code": "0584",
+  "name": "Vadstena kommun",
+  "short": "Vadstena",
+  "slug": "vadstena",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.vadstena.se"
+ },
+ {
+  "code": "0586",
+  "name": "Mjölby kommun",
+  "short": "Mjölby",
+  "slug": "mjolby",
+  "county_code": "05",
+  "county": "Östergötlands län",
+  "website": "https://www.mjolby.se"
+ },
+ {
+  "code": "0604",
+  "name": "Aneby kommun",
+  "short": "Aneby",
+  "slug": "aneby",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.aneby.se"
+ },
+ {
+  "code": "0617",
+  "name": "Gnosjö kommun",
+  "short": "Gnosjö",
+  "slug": "gnosjo",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "https://www.gnosjo.se"
+ },
+ {
+  "code": "0642",
+  "name": "Mullsjö kommun",
+  "short": "Mullsjö",
+  "slug": "mullsjo",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "https://www.mullsjo.se"
+ },
+ {
+  "code": "0643",
+  "name": "Habo kommun",
+  "short": "Habo",
+  "slug": "habo-6",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.habokommun.se"
+ },
+ {
+  "code": "0662",
+  "name": "Gislaveds kommun",
+  "short": "Gislaved",
+  "slug": "gislaved",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.gislaved.se"
+ },
+ {
+  "code": "0665",
+  "name": "Vaggeryds kommun",
+  "short": "Vaggeryd",
+  "slug": "vaggeryd",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.vaggeryd.se"
+ },
+ {
+  "code": "0680",
+  "name": "Jönköpings kommun",
+  "short": "Jönköping",
+  "slug": "jonkoping",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "https://www.jonkoping.se"
+ },
+ {
+  "code": "0682",
+  "name": "Nässjö kommun",
+  "short": "Nässjö",
+  "slug": "nassjo",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.nassjo.se"
+ },
+ {
+  "code": "0683",
+  "name": "Värnamo kommun",
+  "short": "Värnamo",
+  "slug": "varnamo",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "https://kommun.varnamo.se"
+ },
+ {
+  "code": "0684",
+  "name": "Sävsjö kommun",
+  "short": "Sävsjö",
+  "slug": "savsjo",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.savsjo.se"
+ },
+ {
+  "code": "0685",
+  "name": "Vetlanda kommun",
+  "short": "Vetlanda",
+  "slug": "vetlanda",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "https://kommun.vetlanda.se"
+ },
+ {
+  "code": "0686",
+  "name": "Eksjö kommun",
+  "short": "Eksjö",
+  "slug": "eksjo",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.eksjo.se"
+ },
+ {
+  "code": "0687",
+  "name": "Tranås kommun",
+  "short": "Tranås",
+  "slug": "tranas",
+  "county_code": "06",
+  "county": "Jönköpings län",
+  "website": "http://www.tranas.se"
+ },
+ {
+  "code": "0760",
+  "name": "Uppvidinge kommun",
+  "short": "Uppvidinge",
+  "slug": "uppvidinge",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "https://www.uppvidinge.se"
+ },
+ {
+  "code": "0761",
+  "name": "Lessebo kommun",
+  "short": "Lessebo",
+  "slug": "lessebo",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "https://www.lessebo.se"
+ },
+ {
+  "code": "0763",
+  "name": "Tingsryds kommun",
+  "short": "Tingsryd",
+  "slug": "tingsryd",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "https://tingsryd.se"
+ },
+ {
+  "code": "0764",
+  "name": "Alvesta kommun",
+  "short": "Alvesta",
+  "slug": "alvesta",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "http://www.alvesta.se"
+ },
+ {
+  "code": "0765",
+  "name": "Älmhults kommun",
+  "short": "Älmhult",
+  "slug": "almhult",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "http://www.almhult.se"
+ },
+ {
+  "code": "0767",
+  "name": "Markaryds kommun",
+  "short": "Markaryd",
+  "slug": "markaryd",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "https://www.markaryd.se"
+ },
+ {
+  "code": "0780",
+  "name": "Växjö kommun",
+  "short": "Växjö",
+  "slug": "vaxjo",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "https://www.vaxjo.se"
+ },
+ {
+  "code": "0781",
+  "name": "Ljungby kommun",
+  "short": "Ljungby",
+  "slug": "ljungby",
+  "county_code": "07",
+  "county": "Kronobergs län",
+  "website": "http://www.ljungby.se"
+ },
+ {
+  "code": "0821",
+  "name": "Högsby kommun",
+  "short": "Högsby",
+  "slug": "hogsby",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "http://www.hogsby.se"
+ },
+ {
+  "code": "0834",
+  "name": "Torsås kommun",
+  "short": "Torsås",
+  "slug": "torsas",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.torsas.se"
+ },
+ {
+  "code": "0840",
+  "name": "Mörbylånga kommun",
+  "short": "Mörbylånga",
+  "slug": "morbylanga",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.morbylanga.se"
+ },
+ {
+  "code": "0860",
+  "name": "Hultsfreds kommun",
+  "short": "Hultsfred",
+  "slug": "hultsfred",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.hultsfred.se"
+ },
+ {
+  "code": "0861",
+  "name": "Mönsterås kommun",
+  "short": "Mönsterås",
+  "slug": "monsteras",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.monsteras.se"
+ },
+ {
+  "code": "0862",
+  "name": "Emmaboda kommun",
+  "short": "Emmaboda",
+  "slug": "emmaboda",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.emmaboda.se"
+ },
+ {
+  "code": "0880",
+  "name": "Kalmars kommun",
+  "short": "Kalmar",
+  "slug": "kalmar",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.kalmar.se"
+ },
+ {
+  "code": "0881",
+  "name": "Nybro kommun",
+  "short": "Nybro",
+  "slug": "nybro",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "http://www.nybro.se"
+ },
+ {
+  "code": "0882",
+  "name": "Oskarshamns kommun",
+  "short": "Oskarshamn",
+  "slug": "oskarshamn",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.oskarshamn.se"
+ },
+ {
+  "code": "0883",
+  "name": "Västerviks kommun",
+  "short": "Västervik",
+  "slug": "vastervik",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.vastervik.se"
+ },
+ {
+  "code": "0884",
+  "name": "Vimmerby kommun",
+  "short": "Vimmerby",
+  "slug": "vimmerby",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.vimmerby.se"
+ },
+ {
+  "code": "0885",
+  "name": "Borgholms kommun",
+  "short": "Borgholm",
+  "slug": "borgholm",
+  "county_code": "08",
+  "county": "Kalmar län",
+  "website": "https://www.borgholm.se"
+ },
+ {
+  "code": "0980",
+  "name": "Gotlands kommun",
+  "short": "Gotland",
+  "slug": "gotland",
+  "county_code": "09",
+  "county": "Gotlands län",
+  "website": "https://www.gotland.se"
+ },
+ {
+  "code": "1060",
+  "name": "Olofströms kommun",
+  "short": "Olofström",
+  "slug": "olofstrom",
+  "county_code": "10",
+  "county": "Blekinge län",
+  "website": "http://www.olofstrom.se"
+ },
+ {
+  "code": "1080",
+  "name": "Karlskrona kommun",
+  "short": "Karlskrona",
+  "slug": "karlskrona",
+  "county_code": "10",
+  "county": "Blekinge län",
+  "website": "https://www.karlskrona.se"
+ },
+ {
+  "code": "1081",
+  "name": "Ronneby kommun",
+  "short": "Ronneby",
+  "slug": "ronneby",
+  "county_code": "10",
+  "county": "Blekinge län",
+  "website": "http://www.ronneby.se"
+ },
+ {
+  "code": "1082",
+  "name": "Karlshamns kommun",
+  "short": "Karlshamn",
+  "slug": "karlshamn",
+  "county_code": "10",
+  "county": "Blekinge län",
+  "website": "https://www.karlshamn.se"
+ },
+ {
+  "code": "1083",
+  "name": "Sölvesborgs kommun",
+  "short": "Sölvesborg",
+  "slug": "solvesborg",
+  "county_code": "10",
+  "county": "Blekinge län",
+  "website": "http://www.solvesborg.se"
+ },
+ {
+  "code": "1214",
+  "name": "Svalövs kommun",
+  "short": "Svalöv",
+  "slug": "svalov",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.svalov.se"
+ },
+ {
+  "code": "1230",
+  "name": "Staffanstorps kommun",
+  "short": "Staffanstorp",
+  "slug": "staffanstorp",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.staffanstorp.se"
+ },
+ {
+  "code": "1231",
+  "name": "Burlövs kommun",
+  "short": "Burlöv",
+  "slug": "burlov",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://burlov.se"
+ },
+ {
+  "code": "1233",
+  "name": "Vellinge kommun",
+  "short": "Vellinge",
+  "slug": "vellinge",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.vellinge.se"
+ },
+ {
+  "code": "1256",
+  "name": "Östra Göinge kommun",
+  "short": "Östra Göinge",
+  "slug": "ostra-goinge",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.ostragoinge.se"
+ },
+ {
+  "code": "1257",
+  "name": "Örkelljunga kommun",
+  "short": "Örkelljunga",
+  "slug": "orkelljunga",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.orkelljunga.se"
+ },
+ {
+  "code": "1260",
+  "name": "Bjuvs kommun",
+  "short": "Bjuv",
+  "slug": "bjuv",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.bjuv.se"
+ },
+ {
+  "code": "1261",
+  "name": "Kävlinge kommun",
+  "short": "Kävlinge",
+  "slug": "kavlinge",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.kavlinge.se"
+ },
+ {
+  "code": "1262",
+  "name": "Lomma kommun",
+  "short": "Lomma",
+  "slug": "lomma",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://lomma.se"
+ },
+ {
+  "code": "1263",
+  "name": "Svedala kommun",
+  "short": "Svedala",
+  "slug": "svedala",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.svedala.se"
+ },
+ {
+  "code": "1264",
+  "name": "Skurups kommun",
+  "short": "Skurup",
+  "slug": "skurup",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.skurup.se"
+ },
+ {
+  "code": "1265",
+  "name": "Sjöbo kommun",
+  "short": "Sjöbo",
+  "slug": "sjobo",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.sjobo.se"
+ },
+ {
+  "code": "1266",
+  "name": "Hörby kommun",
+  "short": "Hörby",
+  "slug": "horby",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.horby.se"
+ },
+ {
+  "code": "1267",
+  "name": "Höörs kommun",
+  "short": "Höör",
+  "slug": "hoor",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.hoor.se"
+ },
+ {
+  "code": "1270",
+  "name": "Tomelilla kommun",
+  "short": "Tomelilla",
+  "slug": "tomelilla",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.tomelilla.se"
+ },
+ {
+  "code": "1272",
+  "name": "Bromölla kommun",
+  "short": "Bromölla",
+  "slug": "bromolla",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.bromolla.se"
+ },
+ {
+  "code": "1273",
+  "name": "Osby kommun",
+  "short": "Osby",
+  "slug": "osby",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.osby.se"
+ },
+ {
+  "code": "1275",
+  "name": "Perstorps kommun",
+  "short": "Perstorp",
+  "slug": "perstorp",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.perstorp.se"
+ },
+ {
+  "code": "1276",
+  "name": "Klippans kommun",
+  "short": "Klippan",
+  "slug": "klippan",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.klippan.se"
+ },
+ {
+  "code": "1277",
+  "name": "Åstorps kommun",
+  "short": "Åstorp",
+  "slug": "astorp",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.astorp.se"
+ },
+ {
+  "code": "1278",
+  "name": "Båstads kommun",
+  "short": "Båstad",
+  "slug": "bastad",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.bastad.se"
+ },
+ {
+  "code": "1280",
+  "name": "Malmö kommun",
+  "short": "Malmö",
+  "slug": "malmo",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.malmo.se"
+ },
+ {
+  "code": "1281",
+  "name": "Lunds kommun",
+  "short": "Lund",
+  "slug": "lund",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.lund.se"
+ },
+ {
+  "code": "1282",
+  "name": "Landskrona kommun",
+  "short": "Landskrona",
+  "slug": "landskrona",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.landskrona.se"
+ },
+ {
+  "code": "1283",
+  "name": "Helsingborgs kommun",
+  "short": "Helsingborg",
+  "slug": "helsingborg",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.helsingborg.se"
+ },
+ {
+  "code": "1284",
+  "name": "Höganäs kommun",
+  "short": "Höganäs",
+  "slug": "hoganas",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.hoganas.se"
+ },
+ {
+  "code": "1285",
+  "name": "Eslövs kommun",
+  "short": "Eslöv",
+  "slug": "eslov",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.eslov.se"
+ },
+ {
+  "code": "1286",
+  "name": "Ystads kommun",
+  "short": "Ystad",
+  "slug": "ystad",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.ystad.se"
+ },
+ {
+  "code": "1287",
+  "name": "Trelleborgs kommun",
+  "short": "Trelleborg",
+  "slug": "trelleborg",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.trelleborg.se"
+ },
+ {
+  "code": "1290",
+  "name": "Kristianstads kommun",
+  "short": "Kristianstad",
+  "slug": "kristianstad",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.kristianstad.se"
+ },
+ {
+  "code": "1291",
+  "name": "Simrishamns kommun",
+  "short": "Simrishamn",
+  "slug": "simrishamn",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.simrishamn.se"
+ },
+ {
+  "code": "1292",
+  "name": "Ängelholms kommun",
+  "short": "Ängelholm",
+  "slug": "angelholm",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "http://www.angelholm.se"
+ },
+ {
+  "code": "1293",
+  "name": "Hässleholms kommun",
+  "short": "Hässleholm",
+  "slug": "hassleholm",
+  "county_code": "12",
+  "county": "Skåne län",
+  "website": "https://www.hassleholm.se"
+ },
+ {
+  "code": "1315",
+  "name": "Hylte kommun",
+  "short": "Hylte",
+  "slug": "hylte",
+  "county_code": "13",
+  "county": "Hallands län",
+  "website": "https://www.hylte.se"
+ },
+ {
+  "code": "1380",
+  "name": "Halmstads kommun",
+  "short": "Halmstad",
+  "slug": "halmstad",
+  "county_code": "13",
+  "county": "Hallands län",
+  "website": "https://www.halmstad.se"
+ },
+ {
+  "code": "1381",
+  "name": "Laholms kommun",
+  "short": "Laholm",
+  "slug": "laholm",
+  "county_code": "13",
+  "county": "Hallands län",
+  "website": "http://www.laholm.se"
+ },
+ {
+  "code": "1382",
+  "name": "Falkenbergs kommun",
+  "short": "Falkenberg",
+  "slug": "falkenberg",
+  "county_code": "13",
+  "county": "Hallands län",
+  "website": "https://kommun.falkenberg.se"
+ },
+ {
+  "code": "1383",
+  "name": "Varbergs kommun",
+  "short": "Varberg",
+  "slug": "varberg",
+  "county_code": "13",
+  "county": "Hallands län",
+  "website": "https://www.varberg.se"
+ },
+ {
+  "code": "1384",
+  "name": "Kungsbacka kommun",
+  "short": "Kungsbacka",
+  "slug": "kungsbacka",
+  "county_code": "13",
+  "county": "Hallands län",
+  "website": "http://www.kungsbacka.se"
+ },
+ {
+  "code": "1401",
+  "name": "Härryda kommun",
+  "short": "Härryda",
+  "slug": "harryda",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.harryda.se"
+ },
+ {
+  "code": "1402",
+  "name": "Partille kommun",
+  "short": "Partille",
+  "slug": "partille",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.partille.se"
+ },
+ {
+  "code": "1407",
+  "name": "Öckerö kommun",
+  "short": "Öckerö",
+  "slug": "ockero",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.ockero.se"
+ },
+ {
+  "code": "1415",
+  "name": "Stenungsunds kommun",
+  "short": "Stenungsund",
+  "slug": "stenungsund",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.stenungsund.se"
+ },
+ {
+  "code": "1419",
+  "name": "Tjörns kommun",
+  "short": "Tjörn",
+  "slug": "tjorn",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://tjorn.se"
+ },
+ {
+  "code": "1421",
+  "name": "Orusts kommun",
+  "short": "Orust",
+  "slug": "orust",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.orust.se"
+ },
+ {
+  "code": "1427",
+  "name": "Sotenäs kommun",
+  "short": "Sotenäs",
+  "slug": "sotenas",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.sotenas.se"
+ },
+ {
+  "code": "1430",
+  "name": "Munkedals kommun",
+  "short": "Munkedal",
+  "slug": "munkedal",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.munkedal.se"
+ },
+ {
+  "code": "1435",
+  "name": "Tanums kommun",
+  "short": "Tanum",
+  "slug": "tanum",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.tanum.se"
+ },
+ {
+  "code": "1438",
+  "name": "Dals-Eds kommun",
+  "short": "Dals-Ed",
+  "slug": "dals-ed",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.dalsed.se"
+ },
+ {
+  "code": "1439",
+  "name": "Färgelanda kommun",
+  "short": "Färgelanda",
+  "slug": "fargelanda",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.fargelanda.se"
+ },
+ {
+  "code": "1440",
+  "name": "Ale kommun",
+  "short": "Ale",
+  "slug": "ale",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.ale.se"
+ },
+ {
+  "code": "1441",
+  "name": "Lerums kommun",
+  "short": "Lerum",
+  "slug": "lerum",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.lerum.se"
+ },
+ {
+  "code": "1442",
+  "name": "Vårgårda kommun",
+  "short": "Vårgårda",
+  "slug": "vargarda",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.vargarda.se"
+ },
+ {
+  "code": "1443",
+  "name": "Bollebygds kommun",
+  "short": "Bollebygd",
+  "slug": "bollebygd",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.bollebygd.se"
+ },
+ {
+  "code": "1444",
+  "name": "Grästorps kommun",
+  "short": "Grästorp",
+  "slug": "grastorp",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.grastorp.se"
+ },
+ {
+  "code": "1445",
+  "name": "Essunga kommun",
+  "short": "Essunga",
+  "slug": "essunga",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.essunga.se"
+ },
+ {
+  "code": "1446",
+  "name": "Karlsborgs kommun",
+  "short": "Karlsborg",
+  "slug": "karlsborg",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.karlsborg.se"
+ },
+ {
+  "code": "1447",
+  "name": "Gullspångs kommun",
+  "short": "Gullspång",
+  "slug": "gullspang",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://gullspang.se"
+ },
+ {
+  "code": "1452",
+  "name": "Tranemo kommun",
+  "short": "Tranemo",
+  "slug": "tranemo",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.tranemo.se"
+ },
+ {
+  "code": "1460",
+  "name": "Bengtsfors kommun",
+  "short": "Bengtsfors",
+  "slug": "bengtsfors",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.bengtsfors.se"
+ },
+ {
+  "code": "1461",
+  "name": "Melleruds kommun",
+  "short": "Mellerud",
+  "slug": "mellerud",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.mellerud.se"
+ },
+ {
+  "code": "1462",
+  "name": "Lilla Edets kommun",
+  "short": "Lilla Edet",
+  "slug": "lilla-edet",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.lillaedet.se"
+ },
+ {
+  "code": "1463",
+  "name": "Marks kommun",
+  "short": "Mark",
+  "slug": "mark",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.mark.se"
+ },
+ {
+  "code": "1465",
+  "name": "Svenljunga kommun",
+  "short": "Svenljunga",
+  "slug": "svenljunga",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.svenljunga.se"
+ },
+ {
+  "code": "1466",
+  "name": "Herrljunga kommun",
+  "short": "Herrljunga",
+  "slug": "herrljunga",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.herrljunga.se"
+ },
+ {
+  "code": "1470",
+  "name": "Vara kommun",
+  "short": "Vara",
+  "slug": "vara",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.vara.se"
+ },
+ {
+  "code": "1471",
+  "name": "Götene kommun",
+  "short": "Götene",
+  "slug": "gotene",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.gotene.se"
+ },
+ {
+  "code": "1472",
+  "name": "Tibro kommun",
+  "short": "Tibro",
+  "slug": "tibro",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.tibro.se"
+ },
+ {
+  "code": "1473",
+  "name": "Töreboda kommun",
+  "short": "Töreboda",
+  "slug": "toreboda",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://toreboda.se"
+ },
+ {
+  "code": "1480",
+  "name": "Göteborgs kommun",
+  "short": "Göteborg",
+  "slug": "goteborg",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.goteborg.se"
+ },
+ {
+  "code": "1481",
+  "name": "Mölndals kommun",
+  "short": "Mölndal",
+  "slug": "molndal",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.molndal.se"
+ },
+ {
+  "code": "1482",
+  "name": "Kungälvs kommun",
+  "short": "Kungälv",
+  "slug": "kungalv",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.kungalv.se"
+ },
+ {
+  "code": "1484",
+  "name": "Lysekils kommun",
+  "short": "Lysekil",
+  "slug": "lysekil",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.lysekil.se"
+ },
+ {
+  "code": "1485",
+  "name": "Uddevalla kommun",
+  "short": "Uddevalla",
+  "slug": "uddevalla",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.uddevalla.se"
+ },
+ {
+  "code": "1486",
+  "name": "Strömstads kommun",
+  "short": "Strömstad",
+  "slug": "stromstad",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.stromstad.se"
+ },
+ {
+  "code": "1487",
+  "name": "Vänersborgs kommun",
+  "short": "Vänersborg",
+  "slug": "vanersborg",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.vanersborg.se"
+ },
+ {
+  "code": "1488",
+  "name": "Trollhättans kommun",
+  "short": "Trollhättan",
+  "slug": "trollhattan",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.trollhattan.se"
+ },
+ {
+  "code": "1489",
+  "name": "Alingsås kommun",
+  "short": "Alingsås",
+  "slug": "alingsas",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.alingsas.se"
+ },
+ {
+  "code": "1490",
+  "name": "Borås kommun",
+  "short": "Borås",
+  "slug": "boras",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.boras.se"
+ },
+ {
+  "code": "1491",
+  "name": "Ulricehamns kommun",
+  "short": "Ulricehamn",
+  "slug": "ulricehamn",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.ulricehamn.se"
+ },
+ {
+  "code": "1492",
+  "name": "Åmåls kommun",
+  "short": "Åmål",
+  "slug": "amal",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.amal.se"
+ },
+ {
+  "code": "1493",
+  "name": "Mariestads kommun",
+  "short": "Mariestad",
+  "slug": "mariestad",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://mariestad.se"
+ },
+ {
+  "code": "1494",
+  "name": "Lidköpings kommun",
+  "short": "Lidköping",
+  "slug": "lidkoping",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://lidkoping.se"
+ },
+ {
+  "code": "1495",
+  "name": "Skara kommun",
+  "short": "Skara",
+  "slug": "skara",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.skara.se"
+ },
+ {
+  "code": "1496",
+  "name": "Skövde kommun",
+  "short": "Skövde",
+  "slug": "skovde",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.skovde.se"
+ },
+ {
+  "code": "1497",
+  "name": "Hjo kommun",
+  "short": "Hjo",
+  "slug": "hjo",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "http://www.hjo.se"
+ },
+ {
+  "code": "1498",
+  "name": "Tidaholms kommun",
+  "short": "Tidaholm",
+  "slug": "tidaholm",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.tidaholm.se"
+ },
+ {
+  "code": "1499",
+  "name": "Falköpings kommun",
+  "short": "Falköping",
+  "slug": "falkoping",
+  "county_code": "14",
+  "county": "Västra Götalands län",
+  "website": "https://www.falkoping.se"
+ },
+ {
+  "code": "1715",
+  "name": "Kils kommun",
+  "short": "Kil",
+  "slug": "kil",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.kil.se"
+ },
+ {
+  "code": "1730",
+  "name": "Eda kommun",
+  "short": "Eda",
+  "slug": "eda",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.eda.se"
+ },
+ {
+  "code": "1737",
+  "name": "Torsby kommun",
+  "short": "Torsby",
+  "slug": "torsby",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.torsby.se"
+ },
+ {
+  "code": "1760",
+  "name": "Storfors kommun",
+  "short": "Storfors",
+  "slug": "storfors",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "https://www.storfors.se"
+ },
+ {
+  "code": "1761",
+  "name": "Hammarö kommun",
+  "short": "Hammarö",
+  "slug": "hammaro",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "https://www.hammaro.se"
+ },
+ {
+  "code": "1762",
+  "name": "Munkfors kommun",
+  "short": "Munkfors",
+  "slug": "munkfors",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.munkfors.se"
+ },
+ {
+  "code": "1763",
+  "name": "Forshaga kommun",
+  "short": "Forshaga",
+  "slug": "forshaga",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.forshaga.se"
+ },
+ {
+  "code": "1764",
+  "name": "Grums kommun",
+  "short": "Grums",
+  "slug": "grums",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "https://www.grums.se"
+ },
+ {
+  "code": "1765",
+  "name": "Årjängs kommun",
+  "short": "Årjäng",
+  "slug": "arjang",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "https://www.arjang.se"
+ },
+ {
+  "code": "1766",
+  "name": "Sunne kommun",
+  "short": "Sunne",
+  "slug": "sunne",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "https://www.sunne.se"
+ },
+ {
+  "code": "1780",
+  "name": "Karlstads kommun",
+  "short": "Karlstad",
+  "slug": "karlstad",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "https://karlstad.se"
+ },
+ {
+  "code": "1781",
+  "name": "Kristinehamns kommun",
+  "short": "Kristinehamn",
+  "slug": "kristinehamn",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.kristinehamn.se"
+ },
+ {
+  "code": "1782",
+  "name": "Filipstads kommun",
+  "short": "Filipstad",
+  "slug": "filipstad",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.filipstad.se"
+ },
+ {
+  "code": "1783",
+  "name": "Hagfors kommun",
+  "short": "Hagfors",
+  "slug": "hagfors",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.hagfors.se"
+ },
+ {
+  "code": "1784",
+  "name": "Arvika kommun",
+  "short": "Arvika",
+  "slug": "arvika",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "http://www.arvika.se"
+ },
+ {
+  "code": "1785",
+  "name": "Säffle kommun",
+  "short": "Säffle",
+  "slug": "saffle",
+  "county_code": "17",
+  "county": "Värmlands län",
+  "website": "https://www.saffle.se"
+ },
+ {
+  "code": "1814",
+  "name": "Lekebergs kommun",
+  "short": "Lekeberg",
+  "slug": "lekeberg",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.lekeberg.se"
+ },
+ {
+  "code": "1860",
+  "name": "Laxå kommun",
+  "short": "Laxå",
+  "slug": "laxa",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.laxa.se"
+ },
+ {
+  "code": "1861",
+  "name": "Hallsbergs kommun",
+  "short": "Hallsberg",
+  "slug": "hallsberg",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.hallsberg.se"
+ },
+ {
+  "code": "1862",
+  "name": "Degerfors kommun",
+  "short": "Degerfors",
+  "slug": "degerfors",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.degerfors.se"
+ },
+ {
+  "code": "1863",
+  "name": "Hällefors kommun",
+  "short": "Hällefors",
+  "slug": "hallefors",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "https://www.hellefors.se"
+ },
+ {
+  "code": "1864",
+  "name": "Ljusnarsbergs kommun",
+  "short": "Ljusnarsberg",
+  "slug": "ljusnarsberg",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "https://www.ljusnarsberg.se"
+ },
+ {
+  "code": "1880",
+  "name": "Örebro kommun",
+  "short": "Örebro",
+  "slug": "orebro",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.orebro.se"
+ },
+ {
+  "code": "1881",
+  "name": "Kumla kommun",
+  "short": "Kumla",
+  "slug": "kumla",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.kumla.se"
+ },
+ {
+  "code": "1882",
+  "name": "Askersunds kommun",
+  "short": "Askersund",
+  "slug": "askersund",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "https://www.askersund.se"
+ },
+ {
+  "code": "1883",
+  "name": "Karlskoga kommun",
+  "short": "Karlskoga",
+  "slug": "karlskoga",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.karlskoga.se"
+ },
+ {
+  "code": "1884",
+  "name": "Nora kommun",
+  "short": "Nora",
+  "slug": "nora",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "http://www.nora.se"
+ },
+ {
+  "code": "1885",
+  "name": "Lindesbergs kommun",
+  "short": "Lindesberg",
+  "slug": "lindesberg",
+  "county_code": "18",
+  "county": "Örebro län",
+  "website": "https://www.lindesberg.se"
+ },
+ {
+  "code": "1904",
+  "name": "Skinnskattebergs kommun",
+  "short": "Skinnskatteberg",
+  "slug": "skinnskatteberg",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "http://www.skinnskatteberg.se"
+ },
+ {
+  "code": "1907",
+  "name": "Surahammars kommun",
+  "short": "Surahammar",
+  "slug": "surahammar",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "http://www.surahammar.se"
+ },
+ {
+  "code": "1960",
+  "name": "Kungsörs kommun",
+  "short": "Kungsör",
+  "slug": "kungsor",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "http://www.kungsor.se"
+ },
+ {
+  "code": "1961",
+  "name": "Hallstahammars kommun",
+  "short": "Hallstahammar",
+  "slug": "hallstahammar",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "https://www.hallstahammar.se"
+ },
+ {
+  "code": "1962",
+  "name": "Norbergs kommun",
+  "short": "Norberg",
+  "slug": "norberg",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "http://www.norberg.se"
+ },
+ {
+  "code": "1980",
+  "name": "Västerås kommun",
+  "short": "Västerås",
+  "slug": "vasteras",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "http://www.vasteras.se"
+ },
+ {
+  "code": "1981",
+  "name": "Sala kommun",
+  "short": "Sala",
+  "slug": "sala",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "https://www.sala.se"
+ },
+ {
+  "code": "1982",
+  "name": "Fagersta kommun",
+  "short": "Fagersta",
+  "slug": "fagersta",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "http://www.fagersta.se"
+ },
+ {
+  "code": "1983",
+  "name": "Köpings kommun",
+  "short": "Köping",
+  "slug": "koping",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "http://www.koping.se"
+ },
+ {
+  "code": "1984",
+  "name": "Arboga kommun",
+  "short": "Arboga",
+  "slug": "arboga",
+  "county_code": "19",
+  "county": "Västmanlands län",
+  "website": "https://www.arboga.se"
+ },
+ {
+  "code": "2021",
+  "name": "Vansbro kommun",
+  "short": "Vansbro",
+  "slug": "vansbro",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.vansbro.se"
+ },
+ {
+  "code": "2023",
+  "name": "Malung-Sälens kommun",
+  "short": "Malung-Sälen",
+  "slug": "malung-salen",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.malung-salen.se"
+ },
+ {
+  "code": "2026",
+  "name": "Gagnefs kommun",
+  "short": "Gagnef",
+  "slug": "gagnef",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.gagnef.se"
+ },
+ {
+  "code": "2029",
+  "name": "Leksands kommun",
+  "short": "Leksand",
+  "slug": "leksand",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "http://www.leksand.se"
+ },
+ {
+  "code": "2031",
+  "name": "Rättviks kommun",
+  "short": "Rättvik",
+  "slug": "rattvik",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.rattvik.se"
+ },
+ {
+  "code": "2034",
+  "name": "Orsa kommun",
+  "short": "Orsa",
+  "slug": "orsa",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "http://www.orsa.se"
+ },
+ {
+  "code": "2039",
+  "name": "Älvdalens kommun",
+  "short": "Älvdalen",
+  "slug": "alvdalen",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "http://www.alvdalen.se"
+ },
+ {
+  "code": "2061",
+  "name": "Smedjebackens kommun",
+  "short": "Smedjebacken",
+  "slug": "smedjebacken",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "http://www.smedjebacken.se"
+ },
+ {
+  "code": "2062",
+  "name": "Mora kommun",
+  "short": "Mora",
+  "slug": "mora",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://morakommun.se"
+ },
+ {
+  "code": "2080",
+  "name": "Faluns kommun",
+  "short": "Falun",
+  "slug": "falun",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.falun.se"
+ },
+ {
+  "code": "2081",
+  "name": "Borlänge kommun",
+  "short": "Borlänge",
+  "slug": "borlange",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.borlange.se"
+ },
+ {
+  "code": "2082",
+  "name": "Säters kommun",
+  "short": "Säter",
+  "slug": "sater",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "http://www.sater.se"
+ },
+ {
+  "code": "2083",
+  "name": "Hedemora kommun",
+  "short": "Hedemora",
+  "slug": "hedemora",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "http://www.hedemora.se"
+ },
+ {
+  "code": "2084",
+  "name": "Avesta kommun",
+  "short": "Avesta",
+  "slug": "avesta",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.avesta.se"
+ },
+ {
+  "code": "2085",
+  "name": "Ludvika kommun",
+  "short": "Ludvika",
+  "slug": "ludvika",
+  "county_code": "20",
+  "county": "Dalarnas län",
+  "website": "https://www.ludvika.se"
+ },
+ {
+  "code": "2101",
+  "name": "Ockelbo kommun",
+  "short": "Ockelbo",
+  "slug": "ockelbo",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "https://ockelbo.se"
+ },
+ {
+  "code": "2104",
+  "name": "Hofors kommun",
+  "short": "Hofors",
+  "slug": "hofors",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "http://www.hofors.se"
+ },
+ {
+  "code": "2121",
+  "name": "Ovanåkers kommun",
+  "short": "Ovanåker",
+  "slug": "ovanaker",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "https://www.ovanaker.se"
+ },
+ {
+  "code": "2132",
+  "name": "Nordanstigs kommun",
+  "short": "Nordanstig",
+  "slug": "nordanstig",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "http://www.nordanstig.se"
+ },
+ {
+  "code": "2161",
+  "name": "Ljusdals kommun",
+  "short": "Ljusdal",
+  "slug": "ljusdal",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "https://www.ljusdal.se"
+ },
+ {
+  "code": "2180",
+  "name": "Gävle kommun",
+  "short": "Gävle",
+  "slug": "gavle",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "https://www.gavle.se"
+ },
+ {
+  "code": "2181",
+  "name": "Sandvikens kommun",
+  "short": "Sandviken",
+  "slug": "sandviken",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "https://sandviken.se"
+ },
+ {
+  "code": "2182",
+  "name": "Söderhamns kommun",
+  "short": "Söderhamn",
+  "slug": "soderhamn",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "https://www.soderhamn.se"
+ },
+ {
+  "code": "2183",
+  "name": "Bollnäs kommun",
+  "short": "Bollnäs",
+  "slug": "bollnas",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "http://www.bollnas.se"
+ },
+ {
+  "code": "2184",
+  "name": "Hudiksvalls kommun",
+  "short": "Hudiksvall",
+  "slug": "hudiksvall",
+  "county_code": "21",
+  "county": "Gävleborgs län",
+  "website": "http://www.hudiksvall.se"
+ },
+ {
+  "code": "2260",
+  "name": "Ånge kommun",
+  "short": "Ånge",
+  "slug": "ange",
+  "county_code": "22",
+  "county": "Västernorrlands län",
+  "website": "http://www.ange.se"
+ },
+ {
+  "code": "2262",
+  "name": "Timrå kommun",
+  "short": "Timrå",
+  "slug": "timra",
+  "county_code": "22",
+  "county": "Västernorrlands län",
+  "website": "http://www.timra.se"
+ },
+ {
+  "code": "2280",
+  "name": "Härnösands kommun",
+  "short": "Härnösand",
+  "slug": "harnosand",
+  "county_code": "22",
+  "county": "Västernorrlands län",
+  "website": "http://www.harnosand.se"
+ },
+ {
+  "code": "2281",
+  "name": "Sundsvalls kommun",
+  "short": "Sundsvall",
+  "slug": "sundsvall",
+  "county_code": "22",
+  "county": "Västernorrlands län",
+  "website": "http://www.sundsvall.se"
+ },
+ {
+  "code": "2282",
+  "name": "Kramfors kommun",
+  "short": "Kramfors",
+  "slug": "kramfors",
+  "county_code": "22",
+  "county": "Västernorrlands län",
+  "website": "http://www.kramfors.se"
+ },
+ {
+  "code": "2283",
+  "name": "Sollefteå kommun",
+  "short": "Sollefteå",
+  "slug": "solleftea",
+  "county_code": "22",
+  "county": "Västernorrlands län",
+  "website": "https://www.solleftea.se"
+ },
+ {
+  "code": "2284",
+  "name": "Örnsköldsviks kommun",
+  "short": "Örnsköldsvik",
+  "slug": "ornskoldsvik",
+  "county_code": "22",
+  "county": "Västernorrlands län",
+  "website": "https://www.ornskoldsvik.se"
+ },
+ {
+  "code": "2303",
+  "name": "Ragunda kommun",
+  "short": "Ragunda",
+  "slug": "ragunda",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "https://www.ragunda.se"
+ },
+ {
+  "code": "2305",
+  "name": "Bräcke kommun",
+  "short": "Bräcke",
+  "slug": "bracke",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "https://www.bracke.se"
+ },
+ {
+  "code": "2309",
+  "name": "Krokoms kommun",
+  "short": "Krokom",
+  "slug": "krokom",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "http://www.krokom.se"
+ },
+ {
+  "code": "2313",
+  "name": "Strömsunds kommun",
+  "short": "Strömsund",
+  "slug": "stromsund",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "http://www.stromsund.se"
+ },
+ {
+  "code": "2321",
+  "name": "Åre kommun",
+  "short": "Åre",
+  "slug": "are",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "http://www.are.se"
+ },
+ {
+  "code": "2326",
+  "name": "Bergs kommun",
+  "short": "Berg",
+  "slug": "berg",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "https://www.berg.se"
+ },
+ {
+  "code": "2361",
+  "name": "Härjedalens kommun",
+  "short": "Härjedalen",
+  "slug": "harjedalen",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "https://www.herjedalen.se"
+ },
+ {
+  "code": "2380",
+  "name": "Östersunds kommun",
+  "short": "Östersund",
+  "slug": "ostersund",
+  "county_code": "23",
+  "county": "Jämtlands län",
+  "website": "http://www.ostersund.se"
+ },
+ {
+  "code": "2401",
+  "name": "Nordmalings kommun",
+  "short": "Nordmaling",
+  "slug": "nordmaling",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "https://www.nordmaling.se"
+ },
+ {
+  "code": "2403",
+  "name": "Bjurholms kommun",
+  "short": "Bjurholm",
+  "slug": "bjurholm",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "https://www.bjurholm.se"
+ },
+ {
+  "code": "2404",
+  "name": "Vindelns kommun",
+  "short": "Vindeln",
+  "slug": "vindeln",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.vindeln.se"
+ },
+ {
+  "code": "2409",
+  "name": "Robertsfors kommun",
+  "short": "Robertsfors",
+  "slug": "robertsfors",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.robertsfors.se"
+ },
+ {
+  "code": "2417",
+  "name": "Norsjö kommun",
+  "short": "Norsjö",
+  "slug": "norsjo",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "https://www.norsjo.se"
+ },
+ {
+  "code": "2418",
+  "name": "Malå kommun",
+  "short": "Malå",
+  "slug": "mala",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "https://www.mala.se"
+ },
+ {
+  "code": "2421",
+  "name": "Storumans kommun",
+  "short": "Storuman",
+  "slug": "storuman",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.storuman.se"
+ },
+ {
+  "code": "2422",
+  "name": "Sorsele kommun",
+  "short": "Sorsele",
+  "slug": "sorsele",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.sorsele.se"
+ },
+ {
+  "code": "2425",
+  "name": "Dorotea kommun",
+  "short": "Dorotea",
+  "slug": "dorotea",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "https://www.dorotea.se"
+ },
+ {
+  "code": "2460",
+  "name": "Vännäs kommun",
+  "short": "Vännäs",
+  "slug": "vannas",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "https://www.vannas.se"
+ },
+ {
+  "code": "2462",
+  "name": "Vilhelmina kommun",
+  "short": "Vilhelmina",
+  "slug": "vilhelmina",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.vilhelmina.se"
+ },
+ {
+  "code": "2463",
+  "name": "Åsele kommun",
+  "short": "Åsele",
+  "slug": "asele",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "https://www.asele.se"
+ },
+ {
+  "code": "2480",
+  "name": "Umeå kommun",
+  "short": "Umeå",
+  "slug": "umea",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.umea.se"
+ },
+ {
+  "code": "2481",
+  "name": "Lycksele kommun",
+  "short": "Lycksele",
+  "slug": "lycksele",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.lycksele.se"
+ },
+ {
+  "code": "2482",
+  "name": "Skellefteå kommun",
+  "short": "Skellefteå",
+  "slug": "skelleftea",
+  "county_code": "24",
+  "county": "Västerbottens län",
+  "website": "http://www.skelleftea.se"
+ },
+ {
+  "code": "2505",
+  "name": "Arvidsjaurs kommun",
+  "short": "Arvidsjaur",
+  "slug": "arvidsjaur",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "https://www.arvidsjaur.se"
+ },
+ {
+  "code": "2506",
+  "name": "Arjeplogs kommun",
+  "short": "Arjeplog",
+  "slug": "arjeplog",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "http://www.arjeplog.se"
+ },
+ {
+  "code": "2510",
+  "name": "Jokkmokks kommun",
+  "short": "Jokkmokk",
+  "slug": "jokkmokk",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "https://www.jokkmokk.se"
+ },
+ {
+  "code": "2513",
+  "name": "Överkalixs kommun",
+  "short": "Överkalix",
+  "slug": "overkalix",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "https://www.overkalix.se"
+ },
+ {
+  "code": "2514",
+  "name": "Kalixs kommun",
+  "short": "Kalix",
+  "slug": "kalix",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "https://www.kalix.se"
+ },
+ {
+  "code": "2518",
+  "name": "Övertorneå kommun",
+  "short": "Övertorneå",
+  "slug": "overtornea",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "http://www.overtornea.se"
+ },
+ {
+  "code": "2521",
+  "name": "Pajala kommun",
+  "short": "Pajala",
+  "slug": "pajala",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "https://www.pajala.se"
+ },
+ {
+  "code": "2523",
+  "name": "Gällivare kommun",
+  "short": "Gällivare",
+  "slug": "gallivare",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "http://www.gellivare.se"
+ },
+ {
+  "code": "2560",
+  "name": "Älvsbyns kommun",
+  "short": "Älvsbyn",
+  "slug": "alvsbyn",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "https://www.alvsbyn.se"
+ },
+ {
+  "code": "2580",
+  "name": "Luleå kommun",
+  "short": "Luleå",
+  "slug": "lulea",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "http://www.lulea.se"
+ },
+ {
+  "code": "2581",
+  "name": "Piteå kommun",
+  "short": "Piteå",
+  "slug": "pitea",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "http://www.pitea.se"
+ },
+ {
+  "code": "2582",
+  "name": "Bodens kommun",
+  "short": "Boden",
+  "slug": "boden",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "http://www.boden.se"
+ },
+ {
+  "code": "2583",
+  "name": "Haparanda kommun",
+  "short": "Haparanda",
+  "slug": "haparanda",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "http://www.haparanda.se"
+ },
+ {
+  "code": "2584",
+  "name": "Kiruna kommun",
+  "short": "Kiruna",
+  "slug": "kiruna",
+  "county_code": "25",
+  "county": "Norrbottens län",
+  "website": "https://kiruna.se"
+ }
+]

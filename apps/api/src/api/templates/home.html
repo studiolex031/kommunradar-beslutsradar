@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}Bevaka din kommuns beslut – gratis | Beslutsradar{% endblock %}
+{% block description %}Välj din kommun och se exakt var protokoll, upphandlingar och bygg-/markärenden publiceras. Gratis. Vill du ha signalerna i inkorgen varje morgon?{% endblock %}
+{% block main %}
+<div class="wrap">
+  <div class="hero">
+    <span class="pill">Gratis · ingen inloggning · alla 290 kommuner</span>
+    <h1>Bevaka din kommuns beslut<br>innan de blir upphandlingar</h1>
+    <p>Beslutsradar visar var din kommun publicerar protokoll, upphandlingar och bygg-/markärenden.
+       Vill du slippa läsa själv får Kommunradar dem till din inkorg – varje morgon.</p>
+    <form onsubmit="return false;">
+      <input id="search" type="search" placeholder="Skriv din kommun, t.ex. Sundsvall …" autocomplete="off" aria-label="Sök kommun">
+    </form>
+    <div id="results"></div>
+  </div>
+
+  <section>
+    <h2>Så fungerar det</h2>
+    <div class="grid">
+      <div class="card"><div class="num">01</div><h3>Välj kommun</h3><p>Sök fram din kommun och öppna dess radarsida.</p></div>
+      <div class="card"><div class="num">02</div><h3>Hitta källorna</h3><p>Direktlänkar till kommunens egna sidor för upphandling, protokoll, detaljplaner och mark.</p></div>
+      <div class="card"><div class="num">03</div><h3>Få signalerna</h3><p>Låt Kommunradar läsa källorna åt dig och skicka det som är värt din tid – varje morgon.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Gratis källor – eller daglig radar?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Beslutsradar (gratis)</h3>
+        <p>Käll-länkar per kommun. Du läser själv – hundratals protokoll i veckan, utspritt på kommunernas sajter.</p>
+      </div>
+      <div class="card">
+        <h3>Kommunradar (prenumeration)</h3>
+        <p>Dagligt mejl med beslut som rör bygg, mark, solceller och teknik, upphandlingar per kommun och ämne – och direktlänk till underlaget.</p>
+      </div>
+    </div>
+    <div class="btns">
+      <a class="cta" href="{{ kommunradar_url }}{{ utm }}">Starta 7 dagar gratis</a>
+      <a class="cta ghost" href="{{ kommunradar_url }}{{ utm }}">Gratis veckobrev – 0 kr</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Eller bläddra bland alla kommuner</h2>
+    {% for county in county_names %}
+    <div class="county">
+      <h3>{{ county }}</h3>
+      <div class="chips">
+        {% for kommun in kommuner if kommun.county == county %}
+        <a href="/kommun/{{ kommun.slug }}">{{ kommun.short }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  const kommuner = {{ kommuner | tojson }};
+  const input = document.getElementById("search");
+  const results = document.getElementById("results");
+  input.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    results.innerHTML = "";
+    if (q.length < 2) return;
+    const hits = kommuner.filter(k => k.name.toLowerCase().includes(q)).slice(0, 8);
+    for (const k of hits) {
+      const a = document.createElement("a");
+      a.href = "/kommun/" + k.slug;
+      a.textContent = k.name + " · " + k.county;
+      results.appendChild(a);
+    }
+    if (!hits.length) {
+      const p = document.createElement("p");
+      p.textContent = "Ingen kommun matchade. Kontrollera stavningen.";
+      results.appendChild(p);
+    }
+  });
+</script>
+{% endblock %}
